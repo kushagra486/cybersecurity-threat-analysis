@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+fastapi
+uvicorn[standard]
+reportlab
+python-pptx
+pytest
